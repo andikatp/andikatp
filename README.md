@@ -2,7 +2,7 @@
 - 👋 Hi, I’m @andikatp 
 - 👀 I’m a mobile developer
 - 💞️ I’m looking for a freelance / remote job 
-- 📫 How to reach me 
+- 📫 How to reach me
 <!--- [Here](https://www.linkedin.com/in/andikatp/) --->
 
 <!---
